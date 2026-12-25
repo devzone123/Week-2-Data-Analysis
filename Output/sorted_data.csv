@@ -1,0 +1,17 @@
+OrderID,Customer,Category,Quantity,Price,Revenue,Rating
+108,Pooja,Clothing,3.0,250,750.0,3
+111,Ravi,Clothing,2.0,350,700.0,4
+102,Neha,Clothing,3.0,200,600.0,5
+105,Amit,Clothing,2.0,300,600.0,5
+114,Neha,Clothing,2.0,250,500.0,4
+116,Pooja,Electronics,2.0,800,1600.0,5
+107,Ravi,Electronics,2.0,700,1400.0,5
+110,Neha,Electronics,1.0,1200,1200.0,5
+113,Amit,Electronics,3.0,400,1200.0,5
+101,Amit,Electronics,2.0,500,1000.0,4
+104,Pooja,Electronics,1.0,1000,1000.0,4
+115,Ravi,Food,2.8666666666666667,100,856.6666666666666,3
+106,Neha,Food,4.0,150,600.0,4
+109,Amit,Food,6.0,100,600.0,4
+112,Pooja,Food,5.0,120,600.0,3
+103,Ravi,Food,5.0,100,500.0,3
