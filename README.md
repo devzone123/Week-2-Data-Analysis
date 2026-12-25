@@ -18,9 +18,9 @@ This project demonstrates data analysis using Python, Pandas and SQL.
 1. Create database and tables.
 2. Perform SELECT and WHERE queries.
 3. Use ORDER BY and LIMIT.
-4. Perform SUM, AVG, COUNT, MIN and MAX.
+4. Use SUM, AVG, COUNT, MIN and MAX.
 5. Apply GROUP BY and HAVING.
-6. Perform INNER JOIN, LEFT JOIN and RIGHT JOIN.
+6. Perform JOIN operations.
 7. Write subqueries.
 8. Use CASE statements.
 9. Identify top customers.
@@ -55,5 +55,4 @@ Run SQL:
 Open SQL/sql_analysis.sql in MySQL Workbench and execute it.
 
 ## Conclusion
-This project demonstrates basic data cleaning, exploratory data analysis,
-data visualization and SQL-based data analysis.
+This project demonstrates data cleaning, exploratory data analysis, data visualization and SQL-based data analysis.
